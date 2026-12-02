@@ -74,3 +74,16 @@ reverse([2,3,5,8,])
 reverse(9,6,2,1,1]);
 20 mod 2;
 (1,2)=(2,3);
+fun filter_even(x)=
+if x=[] then []
+  else if hd(x) mod 2 = 0 then hd(x)::filter_even(tl(x))
+    else filter_even(tl(x));
+filter_even([]);
+filter_even([2,3,3,4,6,7,8,11,10]);
+filter_even([2,2,2,4,4,6]);
+fun sum_list(x)=
+if x=[] then 0
+  else hd(x)+sum_list(tl(x));
+sum_list([]);
+sun_list([1,2,3,2,21,55]);
+sum_list([22,44,3,20]);
