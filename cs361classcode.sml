@@ -19,9 +19,9 @@ factorial(3);
 fun max(x,y,z) =
   if ((x>y) andalso (x>z)) then x
     else (if (y>z) then y else z);
-max(1,5);
-max(8,2);
-max(3,4);
+max(1,5,3);
+max(8,2,10);
+max(3,4,0);
 fun gcd(m,n) =
 if m=n then n 
   else if m>n then gcd(m-n,n)
@@ -58,7 +58,7 @@ fun length(x)=
 if x = nil then 0
   else 1+length(tl(x));
 length([]);
-length([3,2,5,4]};
+length([3,2,5,4]);
 length([1,1,2,7,2,0,0,5]);
 fun doubleall(x)=
 if x=[] then []
@@ -67,11 +67,11 @@ doubleall([]);
 doubleall([1,1,2,7,2,0,0,5]);
 doubleall([3,5,6]);
 fun reverse(x)=
-if x=nil then nil
+if x=nil then []
   else reverse(tl(x))@[hd(x)];
 reverse([]);
-reverse([2,3,5,8,])
-reverse(9,6,2,1,1]);
+reverse([2,3,5,8]);
+reverse([9,6,2,1,1]);
 20 mod 2;
 (1,2)=(2,3);
 fun filter_even(x)=
@@ -85,5 +85,5 @@ fun sum_list(x)=
 if x=[] then 0
   else hd(x)+sum_list(tl(x));
 sum_list([]);
-sun_list([1,2,3,2,21,55]);
+sum_list([1,2,3,2,21,55]);
 sum_list([22,44,3,20]);
