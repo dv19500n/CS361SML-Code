@@ -149,9 +149,40 @@ fun sum([])=0
 sum([]);
 sum([1,73,5,2,7]);
 sum([3,7,1,8]);
-
 fun f(x) = if x=0 then 1 else 5;
 map f [1,2,4];
 map f[0,0,0,0];
 map f[2,1,0,0,3,0];
 map f;
+datatype 'a BinaryTree =btempty
+| bt of 'a *'a BinaryTree *'a BinaryTree;
+btempty;
+val t = bt(1, btempty, btempty);
+val t2= bt(2, bt(3, btempty, btempty), bt(4, btempty, btempty));
+val t3 = bt(2, bt(3, bt(5, bt(6, btempty, btempty), bt(7, btempty, btempty)), btempty), bt(4, btempty, btempty));
+fun lookup (btempty,_)=false
+  | lookup(bt(root:int,left,right),x:int)=
+      if (x=root) then true
+      else (if(x<=root)then lookup(left,x)
+        else lookup(right,x));
+lookup(t,1);
+lookup(t2,4);
+lookup(t3,0);
+fun inorder (btempty) = []
+  | inorder(bt(root:'a,left,right)) =
+  inorder(left) @ (root :: inorder(right));
+inorder(t);
+inorder(t2);
+inorder(t3);
+fun preorder (btempty) = []
+  | preorder(bt(root:'a,left,right)) =
+root :: (preorder(left) @ preorder(right));
+preorder(t);
+preorder(t2);
+preorder(t3);
+fun postorder (btempty) = []
+  | postorder(bt(root:'a,left,right)) =
+(postorder(left) @ postorder(right)) @ (root ::[]);
+postorder(t);
+postorder(t2);
+postorder(t3);
