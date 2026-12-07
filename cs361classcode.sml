@@ -87,3 +87,71 @@ if x=[] then 0
 sum_list([]);
 sum_list([1,2,3,2,21,55]);
 sum_list([22,44,3,20]);
+(1,2)=(2,3);
+fun reverse2(nil)=nil 
+  | reverse2(x::xs)= reverse2(xs)@[x];
+reverse2([1,2,3,4,5]);
+reverse2([3,1,2,56,4,5]);
+reverse2([12,56,33,7,2,5]);
+fun fact2(0) =1 
+  | fact2(n)= n*fact2(n-1);
+fact2(0);
+fact2(10);
+fact2(5);
+fun apply2(f,L) =
+  if (L=[]) then []
+  else f(hd(L))::(apply2(f,tl(L)));
+apply2(reverse2,[[2,4,7,1,7],[2,3]]);
+apply2(fact2,[0,1,3,5]);
+apply2(reverse2,[]);
+fun square2(x)= (x:int)*x;
+square2(2);
+square2(10);
+square2(4);
+fun exp(x,0)=1
+  | exp(x,y) =x*exp(x,y-1);
+exp(199,0);
+exp(2,6);
+exp(5,2);
+datatype Nat =Zero|Suc of Nat;
+fun plus n Zero=n
+  |plus n (Suc(p))=Suc(plus n p);
+plus (Suc(Zero)) (Suc(Zero));
+plus (Suc(Suc(Suc(Zero)))) (Suc(Suc(Zero)));
+plus (Suc(Suc(Zero))) (Suc(Suc(Zero)));
+fun times n Zero= Zero
+  | times n (Suc(p))=plus (times n p) n;
+times (Suc(Suc(Zero))) Zero;
+times (Suc(Suc(Zero))) (Suc(Zero));
+times (Suc(Suc(Suc(Zero)))) (Suc(Suc(Zero)));
+fun natint Zero =0
+  | natint (Suc(n))=natint(n)+1;
+natint Zero;
+natint (Suc(Suc(Zero)));
+natint (Suc(Suc(Suc(Suc(Zero)))));
+fun intnat 0= Zero
+  | intnat n= Suc(intnat(n-1));
+intnat 0;
+intnat 2;
+intnat 4;
+fun length2(nil)=0
+  | length2(h::t) = 1+length(t);
+length2([3,3,6,1]);
+length2([]);
+length2([3,39,5,27,2]);
+fun concat2([],y)=y
+  | concat2(h::t, y) = h::concat2(t, y);
+concat2([],[3]);
+concat2([4,1,5],[1,3]);
+concat2([22,6,0,1,23],[95,14,3]);
+fun sum([])=0
+  | sum(h::t)= h+sum(t);
+sum([]);
+sum([1,73,5,2,7]);
+sum([3,7,1,8]);
+
+fun f(x) = if x=0 then 1 else 5;
+map f [1,2,4];
+map f[0,0,0,0];
+map f[2,1,0,0,3,0];
+map f;
