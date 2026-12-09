@@ -32,7 +32,7 @@
 - Intnat | int → Nat | Takes in an integer and returns it as a Nat variable
 
 ### Binary Trees
-- Lookup | int BinaryTree * int → bool | Takes in a 
-- Inorder | ∀ 'a . 'a BinaryTree → 'a list |
-- Preorder | ∀ 'a . 'a BinaryTree → 'a list |
-- Postorder |∀ 'a . 'a BinaryTree → 'a list |
+- Lookup | int BinaryTree * int → bool | Takes in a BinaryTree and returns false if tree is empty otherwise it returns true
+- Inorder | ∀ 'a . 'a BinaryTree → 'a list | Takes in a BinaryTree and returns the list inorder
+- Preorder | ∀ 'a . 'a BinaryTree → 'a list | Takes in a BinaryTree and returns the list preorder
+- Postorder |∀ 'a . 'a BinaryTree → 'a list | Takes in a BinaryTree and returns the list postorder
