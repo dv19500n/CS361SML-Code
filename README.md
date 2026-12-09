@@ -16,5 +16,23 @@
 - Filter_even | int list → int list | Filters a list keeping only the even integers
 - Sum_list | int list → int | Sums up all the integers in a list
 ### Pattern Matching and Higher-Order Functions
+- Reverse2 | ∀ 'a . 'a list → 'a list | Takes in a list an reverses the the elements in the list
+- Fact2 | int → int | Takes in a numbers and returns the factorial of the number
+- Apply2 | ∀ ''a 'b . (''a → 'b) * ''a list → 'b list | Takes in a function and a list and applies the function to the list
+- Square2 | int → int | Takes a number and returns the square of the number 
+- Exp | int * int → int | Takes in two variables. The first variable is the base and the second variable is the exponent
+- F and Map | int → int | Takes in a list and if the number is a 0 it turns the number into a 1 otherwise it turns the number into a 5
+- Length2 | ∀ 'a . 'a list → int | Takes in a list and returns the length of the list
+- Concat2 | ∀ 'a . 'a list * 'a list → 'a list | Takes in two list and combines them
+- Sum | int list → int | Takes in a list and returns the sum of all the numbers
 ### 'Nat' Arithmetic
+- Plus | Nat → Nat → Nat | Takes in two Nat variables and adds them
+- Times | Nat → Nat → Nat | Takes in two Nat variables and multiplies them 
+- Natint | Nat → int | Takes in a Nat variable and returns it as an integer
+- Intnat | int → Nat | Takes in an integer and returns it as a Nat variable
+
 ### Binary Trees
+- Lookup | int BinaryTree * int → bool | Takes in a 
+- Inorder | ∀ 'a . 'a BinaryTree → 'a list |
+- Preorder | ∀ 'a . 'a BinaryTree → 'a list |
+- Postorder |∀ 'a . 'a BinaryTree → 'a list |
